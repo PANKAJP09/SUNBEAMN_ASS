@@ -1,0 +1,96 @@
+
+.body {
+    background-color: #f0edff;
+    font-family: Arial;
+}
+.container {
+width: 850px;
+ margin: 40px auto;
+ padding: 30px;
+    background-color: white;
+border-radius: 25px;
+    box-shadow: 0px 5px 15px #d5d0ef;
+}
+h1 {
+    text-align: center;
+  font-size: 45px;
+    color: #10143d;
+    margin-bottom: 45px;
+}
+.input-box {
+    display: flex;
+    gap: 20px;
+}
+input {
+    flex: 1;
+    padding: 15px;
+    font-size: 30px;
+ border: 2px solid #ddd;
+    border-radius: 12px;
+}
+
+button {
+ background-color: #7025d8;
+    color: white;
+  border: none;
+ padding: 15px;
+ font-size: 20px;
+border-radius: 15px;
+    cursor: pointer;
+}
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.info h3 {
+    width: 45%;
+    padding: 15px;
+ text-align: center;
+ border-radius: 12px;
+    background-color: #e5f2ff;
+    color: #173b83;
+}
+
+.info h3:last-child {
+    background-color: #e4f7e6;
+    color: #176b2c;
+}
+
+#taskList {
+    margin-top: 20px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 12px;
+   border: 1px solid #ddd;
+ border-radius: 12px;
+     font-size: 20px;
+}
+
+.task-item input {
+    width: 20px;
+    height: 20px;
+    margin-right: 20px;
+}
+
+.task-item span {
+    flex: 1;
+}
+
+.task-item button {
+ background-color: red;
+padding: 10px 15px;
+    font-size: 18px;
+}
+
+.task-item input:checked + span {
+    text-decoration: line-through;
+}
+.task-item:has(input:checked) {
+    background-color: #e1f6e1;
+}
