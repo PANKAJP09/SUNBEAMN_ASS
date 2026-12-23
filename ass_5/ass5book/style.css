@@ -1,0 +1,21 @@
+ 
+body {
+    margin: 30px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 10px;
+}
+
+table {
+    margin-top: 20px;
+}
